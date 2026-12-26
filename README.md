@@ -26,5 +26,5 @@ And the following turbine assumptions:
 - Shaft bore diameter: 0.80 m
 - Hub extension into the shaft bore: 0.02 m
 
-CFD analysis on the blades is yet to be completed. These parts were designed and created with a simple python program with
+CFD analysis on the blades is yet to be uploaded. These parts were designed and created with a simple python program with
 some turbomachinery code that used a lot of assumptions to create a first pass design.
